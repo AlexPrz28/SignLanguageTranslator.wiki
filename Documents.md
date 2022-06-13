@@ -6,3 +6,7 @@
 # **Team Charter Document:**
 
 [Team Charter](https://docs.google.com/document/d/1DW65_jD0HGYNnUpqX6mXgL3CDOZU0EkV/edit?usp=sharing&ouid=117630452116014731673&rtpof=true&sd=true)
+
+# **Project Plan:**
+
+[Project Plan](https://drive.google.com/file/d/1KGzTafQL-bHCo2EGKIDZg1AjPMSRXQ7n/view?usp=sharing)
