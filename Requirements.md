@@ -14,5 +14,6 @@ Wireframe: https://drive.google.com/file/d/1CyIqrMoCwQT4grZI8TJutB5vTXILjRMW/vie
 
 **Acceptance Criteria**
 * Given that I am making a hand sign, when I make a particular sign, a square is drawn upon my hand indicating which sign corresponds to.
+* Given that I am making a hand sign, an image is taken from the webcam, each 16.7 milliseconds.
 
 Wireframe: https://drive.google.com/file/d/1CyIqrMoCwQT4grZI8TJutB5vTXILjRMW/view?usp=sharing
